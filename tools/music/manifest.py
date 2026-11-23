@@ -22,15 +22,14 @@ FEATURED = {
 }
 
 SPOTLIGHT = {
-    "file": "IMG_3685.mp4",
-    "crop": "720:450:0:420",  # vertical phone video -> keep only the stage
+    "file": "orquestra abertura brasilia sesc.mp4",  # multi-camera edit from SESC
     "date": "2025-12-12",
     "eyebrow": "Orchestra spotlight",
     "title": "Orquestra Sinfônica do Guri",
     "work": "Abertura Brasília, by Ney Rosauro",
     "group": "orchestra",
     "text": [
-        "The orchestra performance I'm proudest of: the Orquestra Sinfônica do Guri on a theater stage in December 2025, playing Abertura Brasília by Ney Rosauro.",
+        "The orchestra performance I'm proudest of: the Orquestra Sinfônica do Guri on the stage of SESC in December 2025, playing Abertura Brasília by Ney Rosauro.",
         "In this piece I played five instruments: snare drum, xylophone, bells, crash cymbals and the queixada, the Brazilian jawbone rattle. That means switching instruments mid-piece without missing an entrance, while following the conductor the whole time. This is the full performance, uncut.",
     ],
 }
@@ -161,9 +160,9 @@ EVENTS = [
     {
         "date": "2024-10-11", "group": "band",
         "title": "Band concert in the auditorium",
-        "text": "A concert on a real auditorium stage, with the percussion section spread across the back: drum kit, bass drum, snare and mallets.",
+        "text": "A concert on a real auditorium stage, opening with The Avengers theme, with the percussion section spread across the back: drum kit, bass drum, snare and mallets.",
         "items": [
-            ("IMG_1756.mp4", "The band on the auditorium stage, euphoniums in front."),
+            ("IMG_1756.mp4", "The Avengers theme, from the middle of the piece, with the band on the auditorium stage.", {"start": 47}),
             ("IMG_1757.mp4", "Second piece, with the percussion section lined up at the back."),
             ("IMG_1758.jpg", "The full band and the audience from the back of the auditorium."),
             ("IMG_1759.mp4", "The conductor brings in the percussion."),
@@ -176,14 +175,14 @@ EVENTS = [
     {
         "date": "2024-11-06", "group": "orchestra",
         "title": "Guri year-end gala at the theater",
-        "text": "The biggest night of the year: choir, Symphony Orchestra and percussion together on a theater stage. The finale filled the whole stage, with the choir behind the orchestra.",
+        "text": "The biggest night of the year: choir, orchestra and percussion together on a theater stage, including The Avengers theme. The finale filled the whole stage, with the choir behind the orchestra.",
         "items": [
             ("IMG_1827.jpg", "The stage set and waiting, before the gala began."),
             ("IMG_1829.mp4", "The choir opens the night."),
             ("IMG_1830 (1).jpg", "The choir taking a bow."),
             ("IMG_1831.mp4", "Another choral piece, led by the conductor."),
             ("IMG_1832.mp4", "The choir sings while percussion joins from the side of the stage."),
-            ("IMG_1835.mp4", "The orchestra's turn: strings, winds and conductor."),
+            ("IMG_1835.mp4", "The Avengers theme at the theater, from the middle of the piece.", {"start": 55}),
             ("IMG_1836.mp4", "The orchestra in full swing."),
             ("IMG_1837.mp4", "Percussion takes the front of the stage with zabumbas and drums."),
             ("IMG_1839.mp4", "A massed choir number with everyone on stage."),
@@ -293,10 +292,10 @@ EVENTS = [
     },
     {
         "date": "2025-12-12", "group": "orchestra",
-        "title": "Abertura Brasília at the theater",
+        "title": "Abertura Brasília at SESC",
         "text": "The last concert of 2025: Abertura Brasília by Ney Rosauro with the Orquestra Sinfônica do Guri. I played snare drum, xylophone, bells, crash cymbals and queixada.",
         "items": [
-            ("IMG_3685.mp4", "Abertura Brasília, full performance. The orchestra spotlight."),
+            ("orquestra abertura brasilia sesc.mp4", "Abertura Brasília, full performance at SESC. The orchestra spotlight."),
         ],
     },
     {
@@ -310,10 +309,10 @@ EVENTS = [
     {
         "date": "2026-05-25", "group": "orchestra",
         "title": "Concert at Polo Harmonia",
-        "text": "A concert at Guri's Polo Harmonia, with the mallet section (marimba and xylophone) at the side of the stage and the strings in front.",
+        "text": "A concert at Guri's Polo Harmonia. I played marimba with pink mallets in Baião, from Cenas Brasileiras by Ney Rosauro, with the rest of the mallet section at the side of the stage.",
         "items": [
             ("IMG_3929.jpg", "The percussion section on stage at Polo Harmonia."),
-            ("IMG_3930.mp4", "A view from the side: the marimba and the percussion section during the concert."),
+            ("IMG_3930.mp4", "Me on marimba with pink mallets in Baião (Cenas Brasileiras, Ney Rosauro), the whole piece.", {"full": True}),
             ("IMG_3932.jpg", "The full ensemble taking the stage."),
         ],
     },

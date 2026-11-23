@@ -27,7 +27,8 @@ for d in ("photos", "thumbs", "clips", "posters", "featured"):
 
 
 def num(f):
-    return re.search(r"IMG_(\d+)", f).group(1)
+    m = re.search(r"IMG_(\d+)", f)
+    return m.group(1) if m else re.sub(r"[^a-z0-9]+", "-", os.path.splitext(f)[0].lower()).strip("-")
 
 
 def run(args):
@@ -95,20 +96,22 @@ def do_video(name, slug, opts):
     post = os.path.join(OUT, "posters", slug + ".jpg")
     meta = os.path.join(OUT, "clips", slug + ".json")
     dur = duration(src)
-    length = min(CLIP, dur)
-    if "start" in opts:
+    length = dur if opts.get("full") else min(CLIP, dur)
+    if opts.get("full"):
+        start = 0.0
+    elif "start" in opts:
         start = float(opts["start"])
     elif os.path.exists(meta) and os.path.exists(clip) and not FORCE:
         start = json.load(open(meta))["start"]
     else:
         start = loudest_start(src, dur, CLIP)
     old = json.load(open(meta)) if os.path.exists(meta) else None
-    if FORCE or not os.path.exists(clip) or (old and abs(old["start"] - start) > 0.5):
+    if FORCE or not os.path.exists(clip) or (old and (abs(old["start"] - start) > 0.5 or abs(old.get("length", CLIP) - length) > 0.5)):
         run(["-ss", f"{start:.2f}", "-i", src, "-t", f"{length:.2f}", "-map_metadata", "-1",
              "-vf", vf(name, 480), "-c:v", "libx264", "-preset", "medium", "-crf", "28",
              "-profile:v", "main", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "96k", "-ac", "2", "-movflags", "+faststart", clip])
-    json.dump({"start": start}, open(meta, "w"))
+    json.dump({"start": start, "length": length}, open(meta, "w"))
     wh = poster(src, start + length / 2, name, post)
     return {"start": round(start, 1), "length": round(length, 1), "full": round(dur), "w": wh[0], "h": wh[1]}
 
@@ -153,7 +156,7 @@ def do_spotlight():
     vfc = f"crop={SPOTLIGHT['crop']}" if SPOTLIGHT.get("crop") else vf(name, 720)
     if FORCE or not os.path.exists(full):
         run(["-i", src, "-map_metadata", "-1", "-vf", vfc, "-c:v", "libx264", "-preset", "slow",
-             "-crf", "24", "-profile:v", "high", "-pix_fmt", "yuv420p",
+             "-crf", "25", "-profile:v", "high", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", full])
     c = cv2.VideoCapture(full)
     c.set(cv2.CAP_PROP_POS_MSEC, 225000)

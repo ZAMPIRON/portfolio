@@ -18,7 +18,7 @@
   const years = data.events.map((e) => parseDate(e.date).y);
   document.getElementById("mp-stats").innerHTML = [
     [`${Math.min(...years)}–${Math.max(...years)}`, "on stage"],
-    [data.events.length, "performances"],
+    [data.events.length, "filmed performances"],
     [nVideos, "videos"],
     [nPhotos, "photos"],
   ].map(([n, l]) => `<li><strong>${n}</strong><span>${l}</span></li>`).join("");
