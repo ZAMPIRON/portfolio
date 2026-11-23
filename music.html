@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Portfolio — Gustavo Zampiron</title>
+  <meta name="description" content="Ten years of percussion: from my first drum lessons to Projeto Guri's percussion ensemble, band and Orquestra Sinfônica in Jundiaí.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="music-page">
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">GZ</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html#frequencyon">FrequencyON</a></li>
+          <li><a href="index.html#buddy-matcher">Buddy Matcher</a></li>
+          <li><a href="index.html#certificates">Certificates</a></li>
+          <li><a href="index.html#music">Music</a></li>
+          <li><a href="index.html#soccer">Soccer</a></li>
+          <li><a href="index.html#community">Community</a></li>
+          <li><a href="index.html#scouts">Scouts</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <a href="music.html" class="btn btn-primary nav-cta" aria-current="page"><span aria-hidden="true">♪</span> Music portfolio</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <header class="mp-hero">
+      <video class="mp-hero-bg" id="hero-bg" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <div class="mp-hero-shade"></div>
+      <div class="container mp-hero-inner">
+        <a class="mp-back" href="index.html#music">← Back to portfolio</a>
+        <p class="eyebrow">Music portfolio</p>
+        <h1>Ten years of <em>percussion</em></h1>
+        <p class="mp-hero-lead">From my first beats on a drum kit at Núcleo de Arte e Música to the marimba, vibraphone, band and Orquestra Sinfônica of Projeto Guri in Jundiaí.</p>
+        <ul class="mp-stats" id="mp-stats" aria-label="In numbers"></ul>
+        <div class="mp-hero-actions">
+          <a class="btn btn-primary btn-lg" href="#featured">▶ Watch the featured performance</a>
+          <a class="btn mp-btn-ghost btn-lg" href="#timeline">Explore the timeline</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ FEATURED ============ -->
+    <section class="mp-featured" id="featured" aria-labelledby="featured-title">
+      <div class="container mp-featured-grid">
+        <div class="mp-featured-media">
+          <video id="featured-video" controls playsinline preload="none"></video>
+        </div>
+        <div class="mp-featured-text">
+          <p class="eyebrow">Featured performance</p>
+          <h2 id="featured-title"></h2>
+          <p class="mp-work" id="featured-work"></p>
+          <ul class="mp-meta" id="featured-meta"></ul>
+          <div id="featured-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ORCHESTRA SPOTLIGHT ============ -->
+    <section class="mp-spotlight" id="orchestra" aria-labelledby="spot-title">
+      <div class="container">
+        <div class="mp-spot-head">
+          <div>
+            <p class="eyebrow" id="spot-eyebrow"></p>
+            <h2 id="spot-title"></h2>
+            <p class="mp-work" id="spot-work"></p>
+            <ul class="mp-meta" id="spot-meta"></ul>
+          </div>
+          <div class="mp-spot-text" id="spot-body"></div>
+        </div>
+        <div class="mp-spot-media">
+          <video id="spot-video" controls playsinline preload="none"></video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIMELINE ============ -->
+    <section class="mp-timeline" id="timeline" aria-labelledby="timeline-title">
+      <div class="container">
+        <p class="eyebrow">The journey</p>
+        <h2 id="timeline-title" class="mp-h2">Every stage, from the beginning</h2>
+        <p class="lead">Each performance has its own story. Videos are short highlights; tap any photo or video to open it.</p>
+
+        <div class="mp-filters" role="group" aria-label="Filter by ensemble" id="mp-filters"></div>
+
+        <div class="mp-events" id="mp-events"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Gustavo Zampiron · <a href="index.html#contact">Contact</a></p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous">‹</button>
+    <div class="lightbox-body">
+      <div class="lightbox-stage"></div>
+      <p class="lightbox-info"></p>
+    </div>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Next">›</button>
+  </div>
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/music-data.js" defer></script>
+  <script src="js/music.js" defer></script>
+</body>
+</html>

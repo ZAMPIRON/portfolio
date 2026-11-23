@@ -15,15 +15,22 @@
   <nav class="nav">
     <div class="container nav-inner">
       <a href="#top" class="nav-logo">GZ</a>
-      <ul class="nav-links">
-        <li><a href="#frequencyon">FrequencyON</a></li>
-        <li><a href="#buddy-matcher">Buddy Matcher</a></li>
-        <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#music">Music</a></li>
-        <li><a href="#soccer">Soccer</a></li>
-        <li><a href="#community">Community</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#frequencyon">FrequencyON</a></li>
+          <li><a href="#buddy-matcher">Buddy Matcher</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#music">Music</a></li>
+          <li><a href="#soccer">Soccer</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#scouts">Scouts</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="music.html" class="btn btn-primary nav-cta"><span aria-hidden="true">♪</span> Music portfolio</a>
+      </div>
     </div>
   </nav>
 
@@ -194,6 +201,10 @@
         <!-- data-start = segundo em que o vídeo começa (o número depois de &t= no link, sem o "s"). -->
         <div class="video" data-youtube="niczAgrah_Y" data-start="1621" data-label="Percussion performance with the orchestra"></div>
 
+        <div class="music-actions">
+          <a class="btn btn-primary btn-lg" href="music.html">See my full music portfolio →</a>
+        </div>
+
         <a class="doc-link" href="docs/arrangement.pdf" target="_blank" rel="noopener">
           <span class="doc-icon" aria-hidden="true">♪</span>
           <span>
@@ -252,6 +263,36 @@
       </div>
     </section>
 
+    <!-- ============ SCOUTS ============ -->
+    <!-- Fotos: images/scouts/scouts-main.jpg (principal) e scouts-1/2/3.jpg (galeria). -->
+    <section id="scouts" class="section">
+      <div class="container">
+        <div class="split split-reverse">
+          <img class="split-photo" src="images/scouts/scouts-main.jpg" alt="Gustavo as a scout">
+          <div>
+            <p class="eyebrow">Scouting</p>
+            <h2>Scouts</h2>
+            <p class="lead">Learning by doing, outdoors and as a team.</p>
+            <p>Scouting taught me to take responsibility, to work with people of all ages and to stay calm when plans change. Camping, knots and first aid were the skills; serving others was the point.</p>
+          </div>
+        </div>
+        <div class="card-grid">
+          <figure class="card">
+            <img src="images/scouts/scouts-1.jpg" alt="Scout activity">
+            <figcaption><strong>Camping</strong><span>Setting up camp with my patrol.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/scouts/scouts-2.jpg" alt="Scout activity">
+            <figcaption><strong>Teamwork</strong><span>Activities where everyone has a role.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/scouts/scouts-3.jpg" alt="Scout activity">
+            <figcaption><strong>Service</strong><span>Helping out in the community.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CONTACT ============ -->
     <section id="contact" class="section section-contact">
       <div class="container">
@@ -274,6 +315,7 @@
     <img alt="">
   </div>
 
+  <script src="js/nav.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

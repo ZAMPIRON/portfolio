@@ -21,7 +21,7 @@ Use sempre **.jpg** e nomes **exatamente** como abaixo (minúsculas, com hífen)
 | `images/community/natal-solidario.jpg` | Natal Solidário | falta |
 | `images/community/jiu-jitsu.jpg` | Jiu-jitsu | falta |
 | `images/community/tennis.jpg` | Tênis | falta |
-| `docs/arrangement.pdf` | Arranjo da audição (PDF) | falta |
+| `docs/arrangement.pdf` | Arranjo da audição (PDF) | ✅ |
 
 Certificado em PDF? Tire um print dele e salve como .jpg.
 
@@ -29,7 +29,16 @@ Certificado em PDF? Tire um print dele e salve como .jpg.
 
 - **Vídeos**: suba no YouTube como "Não listado" e cole só o ID em `data-youtube=""`
   (FrequencyON e Music). Ex.: `https://youtu.be/abc123XYZ` vira `data-youtube="abc123XYZ"`.
-- **E-mail**: troque `SEU-EMAIL@exemplo.com` (aparece 2 vezes).
+
+## Portfólio de música (`music.html`)
+
+- Textos e legendas ficam em `js/music-data.js`. Dá para editar direto lá.
+- As fotos e os vídeos do site ficam em `media/music/` (versões leves, sem GPS).
+- Os originais ficam em `docs/fotos/` e `docs/videos/`, que **não vão para o Git**
+  (estão no `.gitignore`: são 7 GB e têm a localização GPS nas fotos).
+- Para regerar tudo a partir dos originais (ex.: fotos/vídeos novos): edite
+  `tools/music/manifest.py` e rode `python tools/music/build_media.py .`
+  (precisa de `pip install imageio-ffmpeg opencv-python`). Isso sobrescreve `js/music-data.js`.
 
 ## Antes de publicar
 
