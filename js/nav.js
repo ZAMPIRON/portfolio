@@ -25,5 +25,5 @@
   });
 
   // Going back to desktop width resets the menu
-  matchMedia("(min-width: 821px)").addEventListener("change", (e) => e.matches && setOpen(false));
+  matchMedia("(min-width: 1101px)").addEventListener("change", (e) => e.matches && setOpen(false));
 })();

@@ -5,6 +5,7 @@ GROUPS = {
     "percussion": "Projeto Guri · Percussion",
     "band": "Projeto Guri · Band",
     "orchestra": "Orquestra Sinfônica do Guri",
+    "ofaj": "Orquestra Filarmônica do Ápice de Jundiaí",
     "home": "At home",
 }
 
@@ -192,16 +193,6 @@ EVENTS = [
         ],
     },
     {
-        "date": "2024-11-27", "group": "band",
-        "title": "End-of-year band presentation",
-        "text": "Back in the Guri hall to close 2024 with the band, playing for our families one more time.",
-        "items": [
-            ("IMG_1922.mp4", "The band in the hall, flutes in front."),
-            ("IMG_1923.mp4", "The conductor leads the band through the last piece of the year."),
-            ("IMG_1925.jpg", "The band and the audience sharing the room."),
-        ],
-    },
-    {
         "date": "2025-01-19", "group": "home",
         "title": "Love for music, at home",
         "text": "Music isn't only something I do on stage. At home it's what my dad and I do together: he grabs the bass, I play, and we jam without any audience.",
@@ -223,9 +214,10 @@ EVENTS = [
         "title": "Orquestra Sinfônica do Guri in concert",
         "text": "The Orquestra Sinfônica do Guri: violins, cellos, double basses and winds, with the percussion at the back of the stage. Playing in an orchestra means listening to forty other musicians at once.",
         "items": [
-            ("IMG_2692.mp4", "The Symphony Orchestra on stage, strings in front."),
-            ("IMG_2693.mp4", "The conductor shapes a slower passage."),
-            ("IMG_2694.mp4", "The longest work of the program, almost seven minutes."),
+            ("IMG_2692.mp4", "First piece of the concert, strings in front.", {"start": 87, "length": 60}),
+            ("IMG_2693.mp4", "Second piece: the conductor shapes a slower passage.", {"start": 85, "length": 60}),
+            ("IMG_2694.mp4", "Third piece, the longest of the program.", {"start": 113, "length": 60, "part": "a"}),
+            ("IMG_2694.mp4", "The closing piece of the concert.", {"start": 312, "length": 60, "part": "b"}),
         ],
     },
     {
@@ -243,7 +235,7 @@ EVENTS = [
         "items": [
             ("IMG_3126.mp4", "The full orchestra, double basses on the right."),
             ("IMG_3127.mp4", "The conductor in front of the strings, the percussion at the back."),
-            ("IMG_3128.jpg", "With friends from the orchestra after the concert."),
+            ("IMG_3128.jpg", "Me in the Sou Guri shirt with friends who came to watch the concert."),
         ],
     },
     {
@@ -255,11 +247,11 @@ EVENTS = [
         ],
     },
     {
-        "date": "2025-11-24", "group": "orchestra",
-        "title": "Segunda Musical",
-        "text": "An evening concert in the Segunda Musical series. The orchestra filled the room, with the cellos so close to the audience that you could hear every bow stroke.",
+        "date": "2025-11-24", "group": "ofaj",
+        "title": "Orquestra Filarmônica do Ápice de Jundiaí",
+        "text": "Besides Guri, I volunteer as a percussionist with the Orquestra Filarmônica do Ápice de Jundiaí. In this evening concert the orchestra filled the room, with the cellos so close to the audience that you could hear every bow stroke.",
         "items": [
-            ("IMG_3549.mp4", "The orchestra under the Segunda Musical screen."),
+            ("IMG_3549.mp4", "The Orquestra Filarmônica do Ápice de Jundiaí in concert.", {}),
             ("IMG_3550 (1).jpg", "The cellos up front, the rest of the orchestra behind."),
             ("IMG_3551.mp4", "A vertical view: the cello section in front of the full orchestra."),
             ("IMG_3560.mp4", "Another piece, with the whole orchestra behind the cellos."),

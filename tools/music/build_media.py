@@ -96,11 +96,11 @@ def do_video(name, slug, opts):
     post = os.path.join(OUT, "posters", slug + ".jpg")
     meta = os.path.join(OUT, "clips", slug + ".json")
     dur = duration(src)
-    length = dur if opts.get("full") else min(CLIP, dur)
+    length = dur if opts.get("full") else min(opts.get("length", CLIP), dur)
     if opts.get("full"):
         start = 0.0
     elif "start" in opts:
-        start = float(opts["start"])
+        start = min(float(opts["start"]), max(0.0, dur - length))
     elif os.path.exists(meta) and os.path.exists(clip) and not FORCE:
         start = json.load(open(meta))["start"]
     else:
@@ -174,7 +174,7 @@ def iter_items(ev):
 
 for ev in EVENTS:
     for f, cap, opts in iter_items(ev):
-        slug = f"{ev['date']}-{num(f)}"
+        slug = f"{ev['date']}-{num(f)}{opts.get('part', '')}"
         jobs.append((f, slug, opts))
 
 results = {}
@@ -192,8 +192,8 @@ def work(job):
 with ThreadPoolExecutor(max_workers=4) as ex:
     fut_feat = ex.submit(do_featured)
     fut_spot = ex.submit(do_spotlight)
-    for f, r in ex.map(work, jobs):
-        results[f] = r
+    for (f, slug, _), (_, r) in zip(jobs, ex.map(work, jobs)):
+        results[slug] = r
     feat = fut_feat.result()
     spot = fut_spot.result()
 print("featured done", feat, flush=True)
@@ -203,8 +203,8 @@ rel = "media/music/"
 events = []
 for ev in EVENTS:
     items = []
-    for f, cap, _ in iter_items(ev):
-        slug = f"{ev['date']}-{num(f)}"
+    for f, cap, opts in iter_items(ev):
+        slug = f"{ev['date']}-{num(f)}{opts.get('part', '')}"
         if f == FEATURED["file"]:
             items.append({"type": "video", "src": rel + "featured/frevo.mp4", "poster": rel + "featured/frevo.jpg",
                           "caption": cap, "w": feat["w"], "h": feat["h"], "featured": True})
@@ -212,12 +212,12 @@ for ev in EVENTS:
             items.append({"type": "video", "src": rel + "featured/orchestra.mp4", "poster": rel + "featured/orchestra.jpg",
                           "caption": cap, "w": spot["w"], "h": spot["h"], "featured": True})
         elif f.endswith(".mp4"):
-            r = results[f]
+            r = results[slug]
             items.append({"type": "video", "src": rel + f"clips/{slug}.mp4", "poster": rel + f"posters/{slug}.jpg",
                           "caption": cap, "w": r["w"], "h": r["h"],
                           **({"clip": True} if r["full"] > r["length"] + 1 else {})})
         else:
-            r = results[f]
+            r = results[slug]
             items.append({"type": "photo", "src": rel + f"photos/{slug}.jpg", "thumb": rel + f"thumbs/{slug}.jpg",
                           "caption": cap, "w": r["w"], "h": r["h"]})
     events.append({"date": ev["date"], "group": ev["group"], "title": ev["title"], "text": ev["text"], "items": items})

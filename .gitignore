@@ -2,3 +2,5 @@
 # A versão para o site é gerada em media/music/.
 docs/fotos/
 docs/videos/
+docs/novas/
+__pycache__/

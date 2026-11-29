@@ -210,6 +210,7 @@ a { color: inherit; }
   --g-percussion: #2f6df6;
   --g-band: #17a589;
   --g-orchestra: #8e5bd8;
+  --g-ofaj: #c0841a;
   --g-home: #e2557a;
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
 }
@@ -218,6 +219,7 @@ a { color: inherit; }
 .mp-g-percussion { background: var(--g-percussion); }
 .mp-g-band { background: var(--g-band); }
 .mp-g-orchestra { background: var(--g-orchestra); }
+.mp-g-ofaj { background: var(--g-ofaj); }
 .mp-g-home { background: var(--g-home); }
 
 /* Hero */
@@ -402,7 +404,7 @@ a { color: inherit; }
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 820px) {
+@media (max-width: 1100px) {
   /* Hamburger: links viram um painel que desce do topo */
   .nav-toggle { display: flex; }
   .nav-menu {
@@ -417,7 +419,9 @@ a { color: inherit; }
   .nav-links { flex-direction: column; gap: 0; overflow: visible; }
   .nav-links a { display: block; padding: 13px 0; font-size: 1rem; color: var(--text); border-bottom: 1px solid var(--border); }
   .nav-cta { margin-top: 16px; padding: 13px 20px; font-size: 1rem; text-align: center; }
+}
 
+@media (max-width: 820px) {
   .hero { padding: 72px 0 64px; }
   .section { padding: 72px 0; }
   .project-grid { grid-template-columns: 1fr; gap: 32px; }

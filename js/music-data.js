@@ -9,6 +9,7 @@ window.MUSIC = {
     "percussion": "Projeto Guri · Percussion",
     "band": "Projeto Guri · Band",
     "orchestra": "Orquestra Sinfônica do Guri",
+    "ofaj": "Orquestra Filarmônica do Apice de Jundiai",
     "home": "At home"
   },
   "featured": {
@@ -522,13 +523,13 @@ window.MUSIC = {
       "date": "2024-10-11",
       "group": "band",
       "title": "Band concert in the auditorium",
-      "text": "A concert on a real auditorium stage, opening with The Avengers theme, with the percussion section spread across the back: drum kit, bass drum, snare and mallets.",
+      "text": "A concert on a real auditorium stage, with the percussion section spread across the back: drum kit, bass drum, snare and mallets.",
       "items": [
         {
           "type": "video",
           "src": "media/music/clips/2024-10-11-1756.mp4",
           "poster": "media/music/posters/2024-10-11-1756.jpg",
-          "caption": "The Avengers theme, from the middle of the piece, with the band on the auditorium stage.",
+          "caption": "The band on the auditorium stage, euphoniums in front.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -600,7 +601,7 @@ window.MUSIC = {
       "date": "2024-11-06",
       "group": "orchestra",
       "title": "Guri year-end gala at the theater",
-      "text": "The biggest night of the year: choir, orchestra and percussion together on a theater stage, including The Avengers theme. The finale filled the whole stage, with the choir behind the orchestra.",
+      "text": "The biggest night of the year: choir, Symphony Orchestra and percussion together on a theater stage. The finale filled the whole stage, with the choir behind the orchestra.",
       "items": [
         {
           "type": "photo",
@@ -649,7 +650,7 @@ window.MUSIC = {
           "type": "video",
           "src": "media/music/clips/2024-11-06-1835.mp4",
           "poster": "media/music/posters/2024-11-06-1835.jpg",
-          "caption": "The Avengers theme at the theater, from the middle of the piece.",
+          "caption": "The orchestra's turn: strings, winds and conductor.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -1082,7 +1083,7 @@ window.MUSIC = {
       "date": "2026-05-25",
       "group": "orchestra",
       "title": "Concert at Polo Harmonia",
-      "text": "A concert at Guri's Polo Harmonia. I played marimba with pink mallets in Baião, from Cenas Brasileiras by Ney Rosauro, with the rest of the mallet section at the side of the stage.",
+      "text": "A concert at Guri's Polo Harmonia. In The Avengers theme I played marimba with pink mallets, at the side of the stage next to the rest of the mallet section.",
       "items": [
         {
           "type": "photo",
@@ -1096,7 +1097,7 @@ window.MUSIC = {
           "type": "video",
           "src": "media/music/clips/2026-05-25-3930.mp4",
           "poster": "media/music/posters/2026-05-25-3930.jpg",
-          "caption": "Me on marimba with pink mallets in Baião (Cenas Brasileiras, Ney Rosauro), the whole piece.",
+          "caption": "Me on marimba with pink mallets in The Avengers theme, the whole piece.",
           "w": 720,
           "h": 405
         },
