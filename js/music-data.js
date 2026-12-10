@@ -9,7 +9,7 @@ window.MUSIC = {
     "percussion": "Projeto Guri · Percussion",
     "band": "Projeto Guri · Band",
     "orchestra": "Orquestra Sinfônica do Guri",
-    "ofaj": "Orquestra Filarmônica do Apice de Jundiai",
+    "ofaj": "Orquestra Filarmônica do Ápice de Jundiaí",
     "home": "At home"
   },
   "featured": {
@@ -523,13 +523,13 @@ window.MUSIC = {
       "date": "2024-10-11",
       "group": "band",
       "title": "Band concert in the auditorium",
-      "text": "A concert on a real auditorium stage, with the percussion section spread across the back: drum kit, bass drum, snare and mallets.",
+      "text": "A concert on a real auditorium stage, opening with The Avengers theme, with the percussion section spread across the back: drum kit, bass drum, snare and mallets.",
       "items": [
         {
           "type": "video",
           "src": "media/music/clips/2024-10-11-1756.mp4",
           "poster": "media/music/posters/2024-10-11-1756.jpg",
-          "caption": "The band on the auditorium stage, euphoniums in front.",
+          "caption": "The Avengers theme, from the middle of the piece, with the band on the auditorium stage.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -601,7 +601,7 @@ window.MUSIC = {
       "date": "2024-11-06",
       "group": "orchestra",
       "title": "Guri year-end gala at the theater",
-      "text": "The biggest night of the year: choir, Symphony Orchestra and percussion together on a theater stage. The finale filled the whole stage, with the choir behind the orchestra.",
+      "text": "The biggest night of the year: choir, orchestra and percussion together on a theater stage, including The Avengers theme. The finale filled the whole stage, with the choir behind the orchestra.",
       "items": [
         {
           "type": "photo",
@@ -650,7 +650,7 @@ window.MUSIC = {
           "type": "video",
           "src": "media/music/clips/2024-11-06-1835.mp4",
           "poster": "media/music/posters/2024-11-06-1835.jpg",
-          "caption": "The orchestra's turn: strings, winds and conductor.",
+          "caption": "The Avengers theme at the theater, from the middle of the piece.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -711,40 +711,6 @@ window.MUSIC = {
       ]
     },
     {
-      "date": "2024-11-27",
-      "group": "band",
-      "title": "End-of-year band presentation",
-      "text": "Back in the Guri hall to close 2024 with the band, playing for our families one more time.",
-      "items": [
-        {
-          "type": "video",
-          "src": "media/music/clips/2024-11-27-1922.mp4",
-          "poster": "media/music/posters/2024-11-27-1922.jpg",
-          "caption": "The band in the hall, flutes in front.",
-          "w": 720,
-          "h": 405,
-          "clip": true
-        },
-        {
-          "type": "video",
-          "src": "media/music/clips/2024-11-27-1923.mp4",
-          "poster": "media/music/posters/2024-11-27-1923.jpg",
-          "caption": "The conductor leads the band through the last piece of the year.",
-          "w": 720,
-          "h": 405,
-          "clip": true
-        },
-        {
-          "type": "photo",
-          "src": "media/music/photos/2024-11-27-1925.jpg",
-          "thumb": "media/music/thumbs/2024-11-27-1925.jpg",
-          "caption": "The band and the audience sharing the room.",
-          "w": 720,
-          "h": 405
-        }
-      ]
-    },
-    {
       "date": "2025-01-19",
       "group": "home",
       "title": "Love for music, at home",
@@ -797,7 +763,7 @@ window.MUSIC = {
           "type": "video",
           "src": "media/music/clips/2025-07-05-2692.mp4",
           "poster": "media/music/posters/2025-07-05-2692.jpg",
-          "caption": "The Symphony Orchestra on stage, strings in front.",
+          "caption": "First piece of the concert, strings in front.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -806,16 +772,25 @@ window.MUSIC = {
           "type": "video",
           "src": "media/music/clips/2025-07-05-2693.mp4",
           "poster": "media/music/posters/2025-07-05-2693.jpg",
-          "caption": "The conductor shapes a slower passage.",
+          "caption": "Second piece: the conductor shapes a slower passage.",
           "w": 720,
           "h": 405,
           "clip": true
         },
         {
           "type": "video",
-          "src": "media/music/clips/2025-07-05-2694.mp4",
-          "poster": "media/music/posters/2025-07-05-2694.jpg",
-          "caption": "The longest work of the program, almost seven minutes.",
+          "src": "media/music/clips/2025-07-05-2694a.mp4",
+          "poster": "media/music/posters/2025-07-05-2694a.jpg",
+          "caption": "Third piece, the longest of the program.",
+          "w": 720,
+          "h": 405,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2025-07-05-2694b.mp4",
+          "poster": "media/music/posters/2025-07-05-2694b.jpg",
+          "caption": "The closing piece of the concert.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -867,7 +842,7 @@ window.MUSIC = {
           "type": "photo",
           "src": "media/music/photos/2025-11-01-3128.jpg",
           "thumb": "media/music/thumbs/2025-11-01-3128.jpg",
-          "caption": "With friends from the orchestra after the concert.",
+          "caption": "Me in the Sou Guri shirt with friends who came to watch the concert.",
           "w": 720,
           "h": 405
         }
@@ -892,15 +867,15 @@ window.MUSIC = {
     },
     {
       "date": "2025-11-24",
-      "group": "orchestra",
-      "title": "Segunda Musical",
-      "text": "An evening concert in the Segunda Musical series. The orchestra filled the room, with the cellos so close to the audience that you could hear every bow stroke.",
+      "group": "ofaj",
+      "title": "Orquestra Filarmônica do Ápice de Jundiaí",
+      "text": "Besides Guri, I volunteer as a percussionist with the Orquestra Filarmônica do Ápice de Jundiaí. In this evening concert the orchestra filled the room, with the cellos so close to the audience that you could hear every bow stroke.",
       "items": [
         {
           "type": "video",
           "src": "media/music/clips/2025-11-24-3549.mp4",
           "poster": "media/music/posters/2025-11-24-3549.jpg",
-          "caption": "The orchestra under the Segunda Musical screen.",
+          "caption": "The Orquestra Filarmônica do Ápice de Jundiaí in concert.",
           "w": 720,
           "h": 405,
           "clip": true
@@ -1083,7 +1058,7 @@ window.MUSIC = {
       "date": "2026-05-25",
       "group": "orchestra",
       "title": "Concert at Polo Harmonia",
-      "text": "A concert at Guri's Polo Harmonia. In The Avengers theme I played marimba with pink mallets, at the side of the stage next to the rest of the mallet section.",
+      "text": "A concert at Guri's Polo Harmonia. I played marimba with pink mallets in Baião, from Cenas Brasileiras by Ney Rosauro, with the rest of the mallet section at the side of the stage.",
       "items": [
         {
           "type": "photo",
@@ -1097,7 +1072,7 @@ window.MUSIC = {
           "type": "video",
           "src": "media/music/clips/2026-05-25-3930.mp4",
           "poster": "media/music/posters/2026-05-25-3930.jpg",
-          "caption": "Me on marimba with pink mallets in The Avengers theme, the whole piece.",
+          "caption": "Me on marimba with pink mallets in Baião (Cenas Brasileiras, Ney Rosauro), the whole piece.",
           "w": 720,
           "h": 405
         },
@@ -1176,6 +1151,62 @@ window.MUSIC = {
           "w": 720,
           "h": 405,
           "clip": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "group": "orchestra",
+      "title": "My point of view",
+      "text": "A morning concert with the Orquestra Sinfônica do Guri, every piece in full. I strapped a camera to my chest, so you see exactly what I see: the score, the conductor, the brass in front of me and my own hands moving between instruments. For Gênesis, someone also filmed me from the side.",
+      "items": [
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-12-05-9009.mp4",
+          "poster": "media/music/posters/2026-12-05-9009.jpg",
+          "caption": "My point of view in the first piece: bells, vibraphone, suspended cymbal, snare drum and tambourine.",
+          "w": 720,
+          "h": 405
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-12-05-genesis.mp4",
+          "poster": "media/music/posters/2026-12-05-genesis.jpg",
+          "caption": "Gênesis, filmed from the side: me on timpani, the whole piece.",
+          "w": 568,
+          "h": 320
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-12-05-9010.mp4",
+          "poster": "media/music/posters/2026-12-05-9010.jpg",
+          "caption": "Gênesis again, now from my point of view behind the timpani.",
+          "w": 720,
+          "h": 405
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-12-05-9011.mp4",
+          "poster": "media/music/posters/2026-12-05-9011.jpg",
+          "caption": "My point of view on reco-reco, with the brass section right in front of me.",
+          "w": 720,
+          "h": 405
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-12-05-9012.mp4",
+          "poster": "media/music/posters/2026-12-05-9012.jpg",
+          "caption": "My point of view on suspended cymbal and crash cymbals.",
+          "w": 720,
+          "h": 405
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-12-05-9013.mp4",
+          "poster": "media/music/posters/2026-12-05-9013.jpg",
+          "caption": "My point of view in the last piece, from my seat in the percussion section.",
+          "w": 720,
+          "h": 405
         }
       ]
     }

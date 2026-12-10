@@ -31,6 +31,10 @@ def num(f):
     return m.group(1) if m else re.sub(r"[^a-z0-9]+", "-", os.path.splitext(f)[0].lower()).strip("-")
 
 
+def is_video(f):
+    return f.lower().endswith((".mp4", ".mov"))
+
+
 def run(args):
     r = subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", *args], capture_output=True)
     if r.returncode:
@@ -184,7 +188,7 @@ def work(job):
     f, slug, opts = job
     if f in (FEATURED["file"], SPOTLIGHT["file"]):
         return f, None
-    r = do_video(f, slug, opts) if f.endswith(".mp4") else do_photo(f, slug)
+    r = do_video(f, slug, opts) if is_video(f) else do_photo(f, slug)
     print("done", f, flush=True)
     return f, r
 
@@ -211,7 +215,7 @@ for ev in EVENTS:
         elif f == SPOTLIGHT["file"]:
             items.append({"type": "video", "src": rel + "featured/orchestra.mp4", "poster": rel + "featured/orchestra.jpg",
                           "caption": cap, "w": spot["w"], "h": spot["h"], "featured": True})
-        elif f.endswith(".mp4"):
+        elif is_video(f):
             r = results[slug]
             items.append({"type": "video", "src": rel + f"clips/{slug}.mp4", "poster": rel + f"posters/{slug}.jpg",
                           "caption": cap, "w": r["w"], "h": r["h"],

@@ -328,6 +328,19 @@ EVENTS = [
             ("IMG_4573.mp4", "Second piece on the terrace."),
         ],
     },
+    {
+        "date": "2026-12-05", "group": "orchestra",
+        "title": "My point of view",
+        "text": "A morning concert with the Orquestra Sinfônica do Guri, every piece in full. I strapped a camera to my chest, so you see exactly what I see: the score, the conductor, the brass in front of me and my own hands moving between instruments. For Gênesis, someone also filmed me from the side.",
+        "items": [
+            ("IMG_9009.MOV", "My point of view in the first piece: bells, vibraphone, suspended cymbal, snare drum and tambourine.", {"full": True}),
+            ("genesis.mov", "Gênesis, filmed from the side: me on timpani, the whole piece.", {"full": True}),
+            ("IMG_9010.MOV", "Gênesis again, now from my point of view behind the timpani.", {"full": True}),
+            ("IMG_9011.MOV", "My point of view on reco-reco, with the brass section right in front of me.", {"full": True}),
+            ("IMG_9012.MOV", "My point of view on suspended cymbal and crash cymbals.", {"full": True}),
+            ("IMG_9013.MOV", "My point of view in the last piece, from my seat in the percussion section.", {"full": True}),
+        ],
+    },
 ]
 
 ROTATE_CCW = {"IMG_0786.mp4", "IMG_3930.mp4"}
