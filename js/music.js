@@ -42,6 +42,25 @@
     .map((t) => `<li>${esc(t)}</li>`).join("");
   document.getElementById("featured-body").innerHTML = f.text.map((p) => `<p>${esc(p)}</p>`).join("");
 
+  // ---------- My arrangement ----------
+  const ar = data.arrangement;
+  const av = document.getElementById("arr-video");
+  if (ar && av) {
+    const ad = parseDate(ar.date);
+    av.src = ar.src;
+    av.poster = ar.poster;
+    document.getElementById("arr-title").textContent = ar.title;
+    document.getElementById("arr-work").textContent = ar.work;
+    const amins = `${Math.floor(ar.duration / 60)}:${String(ar.duration % 60).padStart(2, "0")} · full performance`;
+    document.getElementById("arr-meta").innerHTML = [data.groups[ar.group], `${MONTHS_LONG[ad.m]} ${ad.y}`, amins]
+      .map((t) => `<li>${esc(t)}</li>`).join("");
+    document.getElementById("arr-body").innerHTML = ar.text.map((p) => `<p>${esc(p)}</p>`).join("");
+    document.getElementById("arr-parts").innerHTML = ar.parts
+      .map((p) => `<li><strong>${esc(p.part)}</strong><span>${esc(p.role)}</span></li>`).join("");
+    av.addEventListener("play", () => fv.pause());
+    fv.addEventListener("play", () => av.pause());
+  }
+
   // ---------- Orchestra spotlight ----------
   const sp = data.spotlight;
   const sv = document.getElementById("spot-video");
@@ -57,7 +76,8 @@
       .filter(Boolean).map((t) => `<li>${esc(t)}</li>`).join("");
     document.getElementById("spot-body").innerHTML = sp.text.map((p) => `<p>${esc(p)}</p>`).join("");
     // only one of the two big players plays at a time
-    sv.addEventListener("play", () => fv.pause());
+    sv.addEventListener("play", () => { fv.pause(); if (av) av.pause(); });
+    if (av) av.addEventListener("play", () => sv.pause());
     fv.addEventListener("play", () => sv.pause());
   } else {
     document.getElementById("orchestra").hidden = true;

@@ -22,6 +22,25 @@ FEATURED = {
     ],
 }
 
+ARRANGEMENT = {
+    "file": "IMG_5252.MP4",
+    "date": "2026-08-20",  # estimated from the file number; no date in the file
+    "title": "Adventure of a Lifetime",
+    "work": "by Coldplay, arranged by me for percussion ensemble",
+    "group": "percussion",
+    "text": [
+        "I wrote this arrangement myself and played it with my percussion class at Projeto Guri. The challenge was taking a pop song built on vocals, electric guitar, bass and drums and giving every one of those layers to a percussion instrument, without losing the groove.",
+    ],
+    "parts": [
+        ("Lead vocal", "Me. I play Chris Martin's vocal line, the melody everyone knows."),
+        ("Vibraphone + glockenspiel", "The second voice, harmonizing above and around the melody."),
+        ("Xylophone", "The guitar riff, the bright, catchy hook that runs through the whole song."),
+        ("Marimba 2", "The harmony: the chords that hold everything together."),
+        ("Marimba 1", "The bass line, down in the low register of the instrument."),
+        ("Drums & percussion", "The drum kit groove, played by the rest of the group just like the band does it."),
+    ],
+}
+
 SPOTLIGHT = {
     "file": "orquestra abertura brasilia sesc.mp4",  # multi-camera edit from SESC
     "date": "2025-12-12",
@@ -210,6 +229,15 @@ EVENTS = [
         ],
     },
     {
+        "date": "2025-06-28", "group": "band",
+        "title": "Band concert on stage",
+        "text": "A band concert on a stage with blue curtains. I'm standing at the back on timpani, with the horns and euphoniums in front of me.",
+        "items": [
+            ("IMG_2638.MP4", "Me on timpani at the back of the stage."),
+            ("IMG_2639.MP4", "Closer in: me on timpani, the horns right in front."),
+        ],
+    },
+    {
         "date": "2025-07-05", "group": "orchestra",
         "title": "Orquestra Sinfônica do Guri in concert",
         "text": "The Orquestra Sinfônica do Guri: violins, cellos, double basses and winds, with the percussion at the back of the stage. Playing in an orchestra means listening to forty other musicians at once.",
@@ -326,6 +354,34 @@ EVENTS = [
             ("IMG_4571.jpg", "The band set up on the terrace, with the city behind."),
             ("IMG_4572.mp4", "First piece, with the vibraphone on the right."),
             ("IMG_4573.mp4", "Second piece on the terrace."),
+        ],
+    },
+    {
+        "date": "2026-08-15", "group": "orchestra",
+        "title": "Orquestra Sinfônica do Guri in concert",
+        "text": "A concert in the Guri hall with the whole orchestra: strings in front, winds behind and the percussion at the back, with the audience packed in right up to the stands.",
+        "items": [
+            ("IMG_5172.MP4", "The conductor bringing in the whole orchestra."),
+            ("IMG_5174.MP4", "Strings and winds together, the hall full."),
+            ("IMG_5175.MP4", "Seen from the back of the audience."),
+            ("IMG_5176.MP4", "The longest piece of the program."),
+            ("IMG_5177.MP4", "Another piece, the conductor up front."),
+            ("IMG_5180.MP4", "Seen from the side of the hall, by the windows."),
+            ("IMG_5190.MP4", "Up close with the violins."),
+            ("IMG_5191.MP4", "The violin section, from among the strings."),
+            ("IMG_5192.MP4", "The strings in full sound."),
+            ("IMG_5193.MP4", "Another piece, from the violin section."),
+            ("IMG_5200.MP4", "The whole orchestra from the first violins."),
+            ("IMG_5201.MP4", "The orchestra from the strings' side."),
+            ("IMG_5202.MP4", "The conductor in the middle of the orchestra."),
+        ],
+    },
+    {
+        "date": "2026-08-20", "group": "percussion",
+        "title": "My arrangement: Adventure of a Lifetime",
+        "text": "My own arrangement of Coldplay's Adventure of a Lifetime, played with my percussion class. The whole performance, with every part explained in the section at the top of this page.",
+        "items": [
+            ("IMG_5252.MP4", "Adventure of a Lifetime, my arrangement, the whole performance."),
         ],
     },
     {

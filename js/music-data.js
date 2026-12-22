@@ -44,6 +44,46 @@ window.MUSIC = {
     "h": 720,
     "duration": 439
   },
+  "arrangement": {
+    "title": "Adventure of a Lifetime",
+    "work": "by Coldplay, arranged by me for percussion ensemble",
+    "date": "2026-08-20",
+    "group": "percussion",
+    "text": [
+      "I wrote this arrangement myself and played it with my percussion class at Projeto Guri. The challenge was taking a pop song built on vocals, electric guitar, bass and drums and giving every one of those layers to a percussion instrument, without losing the groove."
+    ],
+    "parts": [
+      {
+        "part": "Lead vocal",
+        "role": "Me. I play Chris Martin's vocal line, the melody everyone knows."
+      },
+      {
+        "part": "Vibraphone + glockenspiel",
+        "role": "The second voice, harmonizing above and around the melody."
+      },
+      {
+        "part": "Xylophone",
+        "role": "The guitar riff, the bright, catchy hook that runs through the whole song."
+      },
+      {
+        "part": "Marimba 2",
+        "role": "The harmony: the chords that hold everything together."
+      },
+      {
+        "part": "Marimba 1",
+        "role": "The bass line, down in the low register of the instrument."
+      },
+      {
+        "part": "Drums & percussion",
+        "role": "The drum kit groove, played by the rest of the group just like the band does it."
+      }
+    ],
+    "src": "media/music/featured/arrangement.mp4",
+    "poster": "media/music/featured/arrangement.jpg",
+    "w": 1280,
+    "h": 720,
+    "duration": 244
+  },
   "events": [
     {
       "date": "2016-07-15",
@@ -754,6 +794,32 @@ window.MUSIC = {
       ]
     },
     {
+      "date": "2025-06-28",
+      "group": "band",
+      "title": "Band concert on stage",
+      "text": "A band concert on a stage with blue curtains. I'm standing at the back on timpani, with the horns and euphoniums in front of me.",
+      "items": [
+        {
+          "type": "video",
+          "src": "media/music/clips/2025-06-28-2638.mp4",
+          "poster": "media/music/posters/2025-06-28-2638.jpg",
+          "caption": "Me on timpani at the back of the stage.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2025-06-28-2639.mp4",
+          "poster": "media/music/posters/2025-06-28-2639.jpg",
+          "caption": "Closer in: me on timpani, the horns right in front.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        }
+      ]
+    },
+    {
       "date": "2025-07-05",
       "group": "orchestra",
       "title": "Orquestra Sinfônica do Guri in concert",
@@ -1151,6 +1217,148 @@ window.MUSIC = {
           "w": 720,
           "h": 405,
           "clip": true
+        }
+      ]
+    },
+    {
+      "date": "2026-08-15",
+      "group": "orchestra",
+      "title": "Orquestra Sinfônica do Guri in concert",
+      "text": "A concert in the Guri hall with the whole orchestra: strings in front, winds behind and the percussion at the back, with the audience packed in right up to the stands.",
+      "items": [
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5172.mp4",
+          "poster": "media/music/posters/2026-08-15-5172.jpg",
+          "caption": "The conductor bringing in the whole orchestra.",
+          "w": 720,
+          "h": 405,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5174.mp4",
+          "poster": "media/music/posters/2026-08-15-5174.jpg",
+          "caption": "Strings and winds together, the hall full.",
+          "w": 720,
+          "h": 405,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5175.mp4",
+          "poster": "media/music/posters/2026-08-15-5175.jpg",
+          "caption": "Seen from the back of the audience.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5176.mp4",
+          "poster": "media/music/posters/2026-08-15-5176.jpg",
+          "caption": "The longest piece of the program.",
+          "w": 720,
+          "h": 405,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5177.mp4",
+          "poster": "media/music/posters/2026-08-15-5177.jpg",
+          "caption": "Another piece, the conductor up front.",
+          "w": 720,
+          "h": 405,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5180.mp4",
+          "poster": "media/music/posters/2026-08-15-5180.jpg",
+          "caption": "Seen from the side of the hall, by the windows.",
+          "w": 720,
+          "h": 405,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5190.mp4",
+          "poster": "media/music/posters/2026-08-15-5190.jpg",
+          "caption": "Up close with the violins.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5191.mp4",
+          "poster": "media/music/posters/2026-08-15-5191.jpg",
+          "caption": "The violin section, from among the strings.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5192.mp4",
+          "poster": "media/music/posters/2026-08-15-5192.jpg",
+          "caption": "The strings in full sound.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5193.mp4",
+          "poster": "media/music/posters/2026-08-15-5193.jpg",
+          "caption": "Another piece, from the violin section.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5200.mp4",
+          "poster": "media/music/posters/2026-08-15-5200.jpg",
+          "caption": "The whole orchestra from the first violins.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5201.mp4",
+          "poster": "media/music/posters/2026-08-15-5201.jpg",
+          "caption": "The orchestra from the strings' side.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        },
+        {
+          "type": "video",
+          "src": "media/music/clips/2026-08-15-5202.mp4",
+          "poster": "media/music/posters/2026-08-15-5202.jpg",
+          "caption": "The conductor in the middle of the orchestra.",
+          "w": 405,
+          "h": 720,
+          "clip": true
+        }
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "group": "percussion",
+      "title": "My arrangement: Adventure of a Lifetime",
+      "text": "My own arrangement of Coldplay's Adventure of a Lifetime, played with my percussion class. The whole performance, with every part explained in the section at the top of this page.",
+      "items": [
+        {
+          "type": "video",
+          "src": "media/music/featured/arrangement.mp4",
+          "poster": "media/music/featured/arrangement.jpg",
+          "caption": "Adventure of a Lifetime, my arrangement, the whole performance.",
+          "w": 1280,
+          "h": 720,
+          "featured": true
         }
       ]
     },

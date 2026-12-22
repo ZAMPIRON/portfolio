@@ -63,9 +63,10 @@
         <h2>FrequencyON</h2>
         <p class="lead">Attendance that takes itself. A facial-recognition totem that helps schools spot students at risk of dropping out before it's too late.</p>
 
-        <!-- Cole o ID do vídeo do YouTube (Não listado) em data-youtube.
-             Ex.: https://youtu.be/dQw4w9WgXcQ  ->  data-youtube="dQw4w9WgXcQ" -->
-        <div class="video" data-youtube="" data-label="FrequencyON demo (1–2 min)"></div>
+        <div class="video">
+          <video src="media/frequencyon/pitch.mp4" poster="media/frequencyon/pitch.jpg" controls playsinline preload="none" aria-label="FrequencyON pitch video"></video>
+        </div>
+        <p class="video-note">Pitch video, in Portuguese with subtitles: the problem, the totem in action and how it was built.</p>
 
         <div class="project-grid">
           <div class="project-text">
@@ -99,6 +100,26 @@
             <!-- Foto do totem de verdade: salve em images/frequencyon/totem.jpg e descomente a linha abaixo.
             <img src="images/frequencyon/totem.jpg" alt="The FrequencyON totem installed at the school"> -->
           </div>
+        </div>
+
+        <h3 class="subhead">Final presentation at SENAI</h3>
+        <div class="card-grid">
+          <figure class="card">
+            <img src="images/frequencyon/team.jpg" alt="The FrequencyON team with the totem and the printed thesis in front of the TCC slide">
+            <figcaption><strong>The team</strong><span>Our group after the final presentation, with the totem and the printed thesis.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/frequencyon/demo-on-stage.jpg" alt="Students presenting FrequencyON on stage at the SENAI auditorium">
+            <figcaption><strong>Live demo</strong><span>Registering a face in the system, live, in front of the evaluation panel.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/frequencyon/live-recognition.jpg" alt="FrequencyON recognizing a face on the projector screen">
+            <figcaption><strong>Recognition on screen</strong><span>The totem recognizing a face in real time, projected for the whole auditorium.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <img src="images/frequencyon/technologies-slide.jpg" alt="Slide listing the technologies used in FrequencyON">
+            <figcaption><strong>The stack</strong><span>Walking the panel through the technologies behind the project.</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -162,7 +183,6 @@
     </section>
 
     <!-- ============ SENAI ============ -->
-    <!-- Fotos: images/senai/senai-main.jpg e project-1/2/3.jpg. Vídeos dos projetos: em breve. -->
     <section id="senai" class="section">
       <div class="container">
         <div class="split">
@@ -171,7 +191,7 @@
             <p class="eyebrow">Technical education</p>
             <h2>SENAI</h2>
             <p class="lead">Technical course at SENAI, learning by building real projects.</p>
-            <p>At SENAI I turn what I learn in class into working projects. Here are some of the things I've built and filmed along the way.</p>
+            <p>At SENAI I turn what I learn in class into working projects. Here are some of the things I've built, fixed and filmed along the way.</p>
           </div>
         </div>
         <div class="card-grid">
@@ -184,12 +204,12 @@
             <figcaption><strong>1st place: HTML quiz</strong><span>I won our class Kahoot on front-end basics (I'm “ai papain” at the top of the podium).</span></figcaption>
           </figure>
           <figure class="card">
-            <img src="images/senai/project-1.jpg" alt="SENAI project">
-            <figcaption><strong>Project video</strong><span>Coming soon.</span></figcaption>
+            <video src="media/senai/mqtt-broker.mp4" poster="media/senai/mqtt-broker.jpg" controls playsinline preload="none" aria-label="MQTT broker project: a web page sends a message that lights an LED in Morse code"></video>
+            <figcaption><strong>MQTT broker: text to Morse</strong><span>A Raspberry Pi runs the MQTT broker. I type a message on a web page, it travels through the broker and blinks an LED in Morse code on a breadboard.</span></figcaption>
           </figure>
           <figure class="card">
-            <img src="images/senai/project-2.jpg" alt="SENAI project">
-            <figcaption><strong>Project video</strong><span>Coming soon.</span></figcaption>
+            <img src="images/senai/formatting-pcs.jpg" alt="Rows of SENAI laptops being set up in a classroom">
+            <figcaption><strong>Formatting the whole lab</strong><span>We reinstalled every computer in the SENAI lab, one laptop at a time.</span></figcaption>
           </figure>
         </div>
       </div>
@@ -274,7 +294,7 @@
             <p class="eyebrow">Sports</p>
             <h2>Soccer</h2>
             <p class="lead">Champion and top scorer.</p>
-            <p>Soccer taught me teamwork, leadership and how to perform under pressure. Scoring goals is great, but winning together as a team is what I value most.</p>
+            <p>I've played soccer for as long as I can remember, from organized matches to pickup games with family and friends. Soccer taught me teamwork, leadership and how to perform under pressure. Scoring goals is great, but winning together as a team is what I value most.</p>
             <ul class="stats">
               <li><strong>🏆</strong><span>Champion</span></li>
               <li><strong>⚽</strong><span>Top scorer</span></li>
@@ -289,6 +309,18 @@
           <figure class="card">
             <img src="images/soccer/on-the-field.jpg" alt="Boys playing a soccer match on a grass field">
             <figcaption><strong>On the field</strong><span>Game day: chasing the ball on the big field.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video src="media/soccer/pickup-2135.mp4" poster="media/soccer/pickup-2135.jpg" controls playsinline preload="none" aria-label="Video of a pickup soccer game on a grass field at sunset"></video>
+            <figcaption><strong>Weekend pickup game</strong><span>Family and friends on the farm field, playing until the sun went down.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video src="media/soccer/pickup-2148.mp4" poster="media/soccer/pickup-2148.jpg" controls playsinline preload="none" aria-label="Video of a pickup soccer game on a grass field"></video>
+            <figcaption><strong>Another round</strong><span>Two small goals, a big field and everyone running after the ball.</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video src="media/soccer/pickup-3093.mp4" poster="media/soccer/pickup-3093.jpg" controls playsinline preload="none" aria-label="Vertical video of a pickup soccer game"></video>
+            <figcaption><strong>Always playing</strong><span>Any field, any day: if there's a ball, I'm in.</span></figcaption>
           </figure>
         </div>
       </div>

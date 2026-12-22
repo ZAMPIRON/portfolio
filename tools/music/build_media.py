@@ -13,7 +13,7 @@ import cv2
 import imageio_ffmpeg
 
 sys.path.insert(0, os.path.dirname(__file__))
-from manifest import EVENTS, FEATURED, GROUPS, ROTATE_CCW, SPOTLIGHT
+from manifest import ARRANGEMENT, EVENTS, FEATURED, GROUPS, ROTATE_CCW, SPOTLIGHT
 
 REPO = sys.argv[1]
 SRC = os.path.join(REPO, "docs")
@@ -169,6 +169,19 @@ def do_spotlight():
     return {"full": round(duration(full)), "w": im.shape[1], "h": im.shape[0]}
 
 
+def do_arrangement():
+    name = ARRANGEMENT["file"]
+    src = os.path.join(SRC, "videos", name)
+    full = os.path.join(OUT, "featured", "arrangement.mp4")
+    dur = duration(src)
+    if FORCE or not os.path.exists(full):
+        run(["-i", src, "-map_metadata", "-1", "-vf", vf(name, 720), "-c:v", "libx264",
+             "-preset", "slow", "-crf", "25", "-profile:v", "high", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", full])
+    wh = poster(src, 60, name, os.path.join(OUT, "featured", "arrangement.jpg"), 1280)
+    return {"full": round(dur), "w": wh[0], "h": wh[1]}
+
+
 jobs = []
 def iter_items(ev):
     for it in ev["items"]:
@@ -186,7 +199,7 @@ results = {}
 
 def work(job):
     f, slug, opts = job
-    if f in (FEATURED["file"], SPOTLIGHT["file"]):
+    if f in (FEATURED["file"], SPOTLIGHT["file"], ARRANGEMENT["file"]):
         return f, None
     r = do_video(f, slug, opts) if is_video(f) else do_photo(f, slug)
     print("done", f, flush=True)
@@ -196,10 +209,12 @@ def work(job):
 with ThreadPoolExecutor(max_workers=4) as ex:
     fut_feat = ex.submit(do_featured)
     fut_spot = ex.submit(do_spotlight)
+    fut_arr = ex.submit(do_arrangement)
     for (f, slug, _), (_, r) in zip(jobs, ex.map(work, jobs)):
         results[slug] = r
     feat = fut_feat.result()
     spot = fut_spot.result()
+    arr = fut_arr.result()
 print("featured done", feat, flush=True)
 
 # ---------- js/music-data.js ----------
@@ -215,6 +230,9 @@ for ev in EVENTS:
         elif f == SPOTLIGHT["file"]:
             items.append({"type": "video", "src": rel + "featured/orchestra.mp4", "poster": rel + "featured/orchestra.jpg",
                           "caption": cap, "w": spot["w"], "h": spot["h"], "featured": True})
+        elif f == ARRANGEMENT["file"]:
+            items.append({"type": "video", "src": rel + "featured/arrangement.mp4", "poster": rel + "featured/arrangement.jpg",
+                          "caption": cap, "w": arr["w"], "h": arr["h"], "featured": True})
         elif is_video(f):
             r = results[slug]
             items.append({"type": "video", "src": rel + f"clips/{slug}.mp4", "poster": rel + f"posters/{slug}.jpg",
@@ -237,6 +255,11 @@ data = {
     "spotlight": {k: SPOTLIGHT[k] for k in ("eyebrow", "title", "work", "date", "group", "text")} | {
         "src": rel + "featured/orchestra.mp4", "poster": rel + "featured/orchestra.jpg",
         "w": spot["w"], "h": spot["h"], "duration": spot["full"],
+    },
+    "arrangement": {k: ARRANGEMENT[k] for k in ("title", "work", "date", "group", "text")} | {
+        "parts": [{"part": a, "role": b} for a, b in ARRANGEMENT["parts"]],
+        "src": rel + "featured/arrangement.mp4", "poster": rel + "featured/arrangement.jpg",
+        "w": arr["w"], "h": arr["h"], "duration": arr["full"],
     },
     "events": events,
 }

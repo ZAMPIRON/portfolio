@@ -2,7 +2,7 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // YouTube embeds: <div class="video" data-youtube="VIDEO_ID" data-start="SECONDS">
-document.querySelectorAll(".video").forEach((box) => {
+document.querySelectorAll(".video[data-youtube]").forEach((box) => {
   const id = box.dataset.youtube.trim();
   if (!id) {
     box.innerHTML = `<div class="placeholder">VIDEO: ${box.dataset.label}<br>paste the YouTube ID in data-youtube</div>`;
