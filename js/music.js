@@ -170,6 +170,7 @@
   const stage = lb.querySelector(".lightbox-stage");
   const info = lb.querySelector(".lightbox-info");
   let current = -1;
+  let playlist = visible; // what the arrows walk through
   let lastFocus = null;
 
   function render() {
@@ -190,15 +191,17 @@
       stage.appendChild(v);
     }
     const d = parseDate(it.ev.date);
-    const pos = visible.indexOf(current) + 1;
-    info.innerHTML = `${esc(it.caption)}<small>${esc(it.ev.title)} · ${MONTHS_LONG[d.m]} ${d.day}, ${d.y} · ${pos} / ${visible.length}</small>`;
+    const pos = playlist.indexOf(current) + 1;
+    info.innerHTML = `${esc(it.caption)}<small>${esc(it.ev.title)} · ${MONTHS_LONG[d.m]} ${d.day}, ${d.y} · ${pos} / ${playlist.length}</small>`;
   }
 
-  function openAt(i) {
+  function openAt(i, seq = visible) {
     lastFocus = document.activeElement;
+    playlist = seq;
     current = i;
     fv.pause();
     sv.pause();
+    if (av) av.pause();
     render();
     lb.hidden = false;
     document.body.style.overflow = "hidden";
@@ -212,10 +215,35 @@
     if (lastFocus) lastFocus.focus();
   }
 
+  // ---------- Best moments (open in the lightbox; arrows move between them) ----------
+  const bestGrid = document.getElementById("best-grid");
+  const best = (data.best || []).map((b) => ({ ...b, i: allItems.findIndex((it) => it.src === b.src) })).filter((b) => b.i >= 0);
+  bestGrid.innerHTML = best.map((b) => {
+    const it = allItems[b.i];
+    const d = parseDate(it.ev.date);
+    return `<figure class="mp-best-card">
+        <button type="button" class="mp-tile-media" data-i="${b.i}" aria-label="Play video: ${esc(b.title)}">
+          <img src="${esc(it.poster)}" alt="" decoding="async" width="${it.w}" height="${it.h}">
+          <span class="mp-play" aria-hidden="true"></span>
+        </button>
+        <figcaption>
+          <span class="mp-best-role">${esc(b.role)}</span>
+          <strong>${esc(b.title)}</strong>
+          <em>${esc(b.work)}</em>
+          <p>${esc(b.text)}</p>
+          <small>${MONTHS_LONG[d.m]} ${d.y}</small>
+        </figcaption>
+      </figure>`;
+  }).join("");
+  bestGrid.addEventListener("click", (e) => {
+    const b = e.target.closest(".mp-tile-media");
+    if (b) openAt(Number(b.dataset.i), best.map((x) => x.i));
+  });
+
   function step(dir) {
-    if (visible.length < 2) return;
-    const pos = visible.indexOf(current);
-    current = visible[(pos + dir + visible.length) % visible.length];
+    if (playlist.length < 2) return;
+    const pos = playlist.indexOf(current);
+    current = playlist[(pos + dir + playlist.length) % playlist.length];
     render();
   }
 

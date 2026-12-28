@@ -259,6 +259,22 @@ a { color: inherit; }
 .mp-btn-ghost { border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; }
 .mp-btn-ghost:hover { border-color: #fff; }
 
+/* Best moments */
+.mp-best { background: #111727; color: #eef1f7; padding: 88px 0; }
+.mp-best .eyebrow { color: #ffd27a; }
+.mp-best-lead { color: #b7bfce; font-size: 1.1rem; max-width: 60ch; }
+.mp-best-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 32px; margin-top: 40px; }
+.mp-best-card { margin: 0; }
+.mp-best-card .mp-tile-media { aspect-ratio: 16 / 9; cursor: pointer; background: #000; }
+.mp-best-card .mp-play { top: auto; left: 16px; bottom: 16px; width: 56px; height: 56px; transform: none; }
+.mp-best-card .mp-tile-media:hover .mp-play { transform: scale(1.08); }
+.mp-best-card figcaption { margin-top: 16px; }
+.mp-best-role { display: block; color: #ffd27a; font-size: 0.85rem; font-weight: 600; }
+.mp-best-card strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 1.7rem; line-height: 1.2; margin-top: 2px; }
+.mp-best-card em { font-family: var(--serif); color: #c9cfdb; }
+.mp-best-card p { color: #b7bfce; margin: 8px 0 6px; }
+.mp-best-card small { color: #a6aebd; font-size: 0.85rem; }
+
 /* Featured */
 .mp-featured { background: #0b0f1a; color: #eef1f7; padding: 96px 0; }
 .mp-featured-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
@@ -462,6 +478,8 @@ a { color: inherit; }
 
 @media (max-width: 640px) {
   .mp-arrangement { padding: 56px 0; }
+  .mp-best { padding: 56px 0; }
+  .mp-best-grid { grid-template-columns: 1fr; gap: 32px; margin-top: 28px; }
   html { scroll-padding-top: 64px; }
   .container { padding: 0 16px; }
 

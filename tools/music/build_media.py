@@ -13,7 +13,7 @@ import cv2
 import imageio_ffmpeg
 
 sys.path.insert(0, os.path.dirname(__file__))
-from manifest import ARRANGEMENT, EVENTS, FEATURED, GROUPS, ROTATE_CCW, SPOTLIGHT
+from manifest import ARRANGEMENT, BEST, EVENTS, FEATURED, GROUPS, ROTATE_CCW, SPOTLIGHT
 
 REPO = sys.argv[1]
 SRC = os.path.join(REPO, "docs")
@@ -112,7 +112,7 @@ def do_video(name, slug, opts):
     old = json.load(open(meta)) if os.path.exists(meta) else None
     if FORCE or not os.path.exists(clip) or (old and (abs(old["start"] - start) > 0.5 or abs(old.get("length", CLIP) - length) > 0.5)):
         run(["-ss", f"{start:.2f}", "-i", src, "-t", f"{length:.2f}", "-map_metadata", "-1",
-             "-vf", vf(name, 480), "-c:v", "libx264", "-preset", "medium", "-crf", "28",
+             "-vf", vf(name, opts.get("height", 480)), "-c:v", "libx264", "-preset", "medium", "-crf", "28" if "height" not in opts else "24",
              "-profile:v", "main", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "96k", "-ac", "2", "-movflags", "+faststart", clip])
     json.dump({"start": start, "length": length}, open(meta, "w"))
@@ -244,8 +244,13 @@ for ev in EVENTS:
                           "caption": cap, "w": r["w"], "h": r["h"]})
     events.append({"date": ev["date"], "group": ev["group"], "title": ev["title"], "text": ev["text"], "items": items})
 
+# Best moments point at timeline items (same video, same poster)
+src_of = {f: it["src"] for ev, out in zip(EVENTS, events) for (f, _, _), it in zip(iter_items(ev), out["items"])}
+best = [{k: b[k] for k in ("title", "work", "role", "text")} | {"src": src_of[b["file"]]} for b in BEST]
+
 data = {
     "groups": GROUPS,
+    "best": best,
     "featured": {
         "title": FEATURED["title"], "work": FEATURED["work"], "instrument": FEATURED["instrument"],
         "date": FEATURED["date"], "group": FEATURED["group"], "text": FEATURED["text"],

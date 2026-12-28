@@ -22,6 +22,22 @@ FEATURED = {
     ],
 }
 
+# "Best moments" at the top of music.html. Each file must also be in EVENTS.
+BEST = [
+    {"file": "IMG_3974.mp4", "title": "Frevo", "work": "Ney Rosauro, from Cenas Brasileiras",
+     "role": "Vibraphone solo",
+     "text": "Fast, syncopated carnival music from Recife. The solo I'm proudest of."},
+    {"file": "IMG_3973.mp4", "title": "Four-mallet vibraphone", "work": "June 2026 percussion recital",
+     "role": "Vibraphone, four mallets",
+     "text": "Two mallets in each hand, playing with the percussion ensemble right before Frevo."},
+    {"file": "orquestra abertura brasilia sesc.mp4", "title": "Abertura Brasília", "work": "Ney Rosauro, with the Orquestra Sinfônica do Guri",
+     "role": "Five percussion instruments",
+     "text": "Snare drum, xylophone, bells, crash cymbals and queixada in a single piece, on stage at SESC."},
+    {"file": "genesis.mov", "title": "Gênesis", "work": "with the Orquestra Sinfônica do Guri",
+     "role": "Timpani",
+     "text": "On timpani for the whole piece, filmed from the side so you can follow my hands."},
+]
+
 ARRANGEMENT = {
     "file": "IMG_5252.MP4",
     "date": "2026-08-20",  # estimated from the file number; no date in the file
@@ -339,9 +355,9 @@ EVENTS = [
     {
         "date": "2026-06-24", "group": "percussion",
         "title": "June percussion recital",
-        "text": "The recital where I played Frevo (featured at the top of this page). Before it, I also played another piece on the vibraphone with yarn mallets, with the marimbas and drum kit behind me.",
+        "text": "The recital where I played Frevo (featured at the top of this page). Before it, I also played a four-mallet piece on the vibraphone, with the marimbas and drum kit behind me.",
         "items": [
-            ("IMG_3973.mp4", "Me earlier in the same recital, on vibraphone with yarn mallets."),
+            ("IMG_3973.mp4", "Me on vibraphone with four mallets, right before Frevo. The whole piece.", {"full": True, "height": 720}),
             ("IMG_3974.mp4", "Me playing Frevo, by Ney Rosauro, on vibraphone. The featured performance."),
             ("IMG_3975.jpg", "The percussion class behind the marimbas after the recital."),
         ],

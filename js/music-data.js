@@ -12,6 +12,36 @@ window.MUSIC = {
     "ofaj": "Orquestra Filarmônica do Ápice de Jundiaí",
     "home": "At home"
   },
+  "best": [
+    {
+      "title": "Frevo",
+      "work": "Ney Rosauro, from Cenas Brasileiras",
+      "role": "Vibraphone solo",
+      "text": "Fast, syncopated carnival music from Recife. The solo I'm proudest of.",
+      "src": "media/music/featured/frevo.mp4"
+    },
+    {
+      "title": "Four-mallet vibraphone",
+      "work": "June 2026 percussion recital",
+      "role": "Vibraphone, four mallets",
+      "text": "Two mallets in each hand, playing with the percussion ensemble right before Frevo.",
+      "src": "media/music/clips/2026-06-24-3973.mp4"
+    },
+    {
+      "title": "Abertura Brasília",
+      "work": "Ney Rosauro, with the Orquestra Sinfônica do Guri",
+      "role": "Five percussion instruments",
+      "text": "Snare drum, xylophone, bells, crash cymbals and queixada in a single piece, on stage at SESC.",
+      "src": "media/music/featured/orchestra.mp4"
+    },
+    {
+      "title": "Gênesis",
+      "work": "with the Orquestra Sinfônica do Guri",
+      "role": "Timpani",
+      "text": "On timpani for the whole piece, filmed from the side so you can follow my hands.",
+      "src": "media/music/clips/2026-12-05-genesis.mp4"
+    }
+  ],
   "featured": {
     "title": "Frevo",
     "work": "from Cenas Brasileiras, by Ney Rosauro",
@@ -1156,16 +1186,15 @@ window.MUSIC = {
       "date": "2026-06-24",
       "group": "percussion",
       "title": "June percussion recital",
-      "text": "The recital where I played Frevo (featured at the top of this page). Before it, I also played another piece on the vibraphone with yarn mallets, with the marimbas and drum kit behind me.",
+      "text": "The recital where I played Frevo (featured at the top of this page). Before it, I also played a four-mallet piece on the vibraphone, with the marimbas and drum kit behind me.",
       "items": [
         {
           "type": "video",
           "src": "media/music/clips/2026-06-24-3973.mp4",
           "poster": "media/music/posters/2026-06-24-3973.jpg",
-          "caption": "Me earlier in the same recital, on vibraphone with yarn mallets.",
+          "caption": "Me on vibraphone with four mallets, right before Frevo. The whole piece.",
           "w": 720,
-          "h": 405,
-          "clip": true
+          "h": 405
         },
         {
           "type": "video",
