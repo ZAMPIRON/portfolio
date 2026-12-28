@@ -5,6 +5,10 @@
   const data = window.MUSIC;
   if (!data) return;
 
+  // Timeline runs from the newest performance back to the first one
+  data.events.sort((a, b) => b.date.localeCompare(a.date));
+  document.getElementById("timeline-year").textContent = new Date().getFullYear();
+
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
