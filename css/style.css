@@ -309,7 +309,7 @@ a { color: inherit; }
 .mp-spot-media video { display: block; width: 100%; aspect-ratio: 16 / 10; background: #000; }
 
 /* My arrangement: light section with a part-by-part breakdown */
-.mp-arrangement { background: #f6f1e7; color: var(--text); padding: 96px 0; }
+.mp-arrangement { background: #f6f1e7; color: #16181d; padding: 96px 0; }
 .mp-arrangement .eyebrow { color: #b0571d; }
 .mp-arrangement h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.02; letter-spacing: -0.02em; }
 .mp-arrangement .mp-work { color: #6a5a48; }
